@@ -195,9 +195,11 @@ server <- function(input, output, session) {
         h2("Welcome to Cardiology Essentials!", style = "color: #34495e;"),
         p("This interactive application is designed to help medical students understand core concepts in cardiology. Use the navigation panel on the left to explore different topics.",
           style = "font-size: 1.1em; line-height: 1.6;"),
-        img(src = "https://placehold.co/600x300/e74c3c/ffffff?text=Heart+Diagram",
-            alt = "Heart Diagram Placeholder",
-            style = "max-width: 100%; height = auto; display: block; margin: 20px auto; border-radius: 8px;"),
+        div(
+          style = "display: flex; align-items: center; justify-content: center; min-height: 220px; margin: 20px auto; border-radius: 8px; background: #f8d7da; color: #b02a37;",
+          icon("heart-pulse", class = "fa-6x"),
+          tags$span("Cardiology Essentials", style = "margin-left: 18px; font-size: 1.4em; font-weight: 600;")
+        ),
         h3("Topics Covered:", style = "color: #34495e;"),
         tags$ul(
           tags$li("Cardiac Cycle: Explore the phases of a heartbeat with a Wiggers Diagram."),
